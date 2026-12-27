@@ -1,7 +1,8 @@
 # Global Multi-Asset Portfolio Optimization & FRM Risk Analytics Lab
 
 > **Author**: Xinming Zhao (Financial Engineering Undergraduate, Nanjing Audit University)  
-> **Stack**: Python · NumPy · Pandas · SciPy (`SLSQP`) · Matplotlib · yfinance · HTML/SVG Interactive Tearsheet
+> **Stack**: Python · NumPy · Pandas · SciPy (`SLSQP`) · Matplotlib · yfinance · HTML/SVG Interactive Tearsheet  
+> **Live Interactive Tearsheet**: [Open Full Wall Street Tearsheet on GitHub Pages →](https://zhaoxinming89-hash.github.io/quant-portfolio-lab/)
 
 A transparent, from-first-principles quantitative portfolio construction and **FRM-aligned market risk analytics** project built on **5 years of real daily market data (`2021-12-16` to `2026-12-15`, 1,254 trading days)** across 6 global cross-asset ETFs.
 
