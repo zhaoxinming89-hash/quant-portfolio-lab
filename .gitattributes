@@ -1,4 +1,5 @@
+*.html linguist-detectable=false
 *.html linguist-generated=true
-docs/* linguist-generated=true
-output/* linguist-generated=true
-data/* linguist-generated=true
+docs/* linguist-vendored
+output/* linguist-vendored
+data/* linguist-vendored
