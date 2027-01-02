@@ -1,3 +1,4 @@
-docs/** linguist-generated=true
-output/** linguist-generated=true
-data/** linguist-generated=true
+*.html linguist-generated=true
+docs/* linguist-generated=true
+output/* linguist-generated=true
+data/* linguist-generated=true
